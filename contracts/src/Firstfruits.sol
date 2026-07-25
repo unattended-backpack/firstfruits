@@ -12,9 +12,10 @@ import { SafeTransferLib } from "solady/utils/SafeTransferLib.sol";
   @custom:benediction DEVS BENEDICAT ET PROTEGAT CONTRACTVM MEVM
   @title Firstfruits
   @author Tim Clancy <tim-clancy.gwei>
-  @custom:terry "Is this too much voodoo for the next ten centuries?"
+  @custom:terry "... that act probably caused God to reveal Himself to me and
+    saved me."
 
-  A charitable giving vault on Rocket Pool. Patrons stake Ether, which is
+  A charitable giving vault built on Rocket Pool. Patrons stake Ether, which is
   converted to rETH. Their principal (denominated in Ether) remains theirs and
   is withdrawable at any time; staking yield is directed to causes of their
   choosing, in percentages they choose.
